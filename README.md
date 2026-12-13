@@ -6,6 +6,41 @@ EC20 SIP Gateway 是运行在 Linux 主机上的家庭电话网关。它通过 E
 
 软件可免费使用。已有兼容模块的用户可以自行部署；软件包面向 Linux x86_64 和 ARM64 设备，提供离线安装方式。
 
+## 网页管理后台
+
+**设备总览**
+
+![设备总览](docs/images/overview.png)
+
+<details>
+<summary>查看更多后台截图</summary>
+
+**通话记录**
+
+![通话记录](docs/images/calls.png)
+
+**短信**
+
+![短信](docs/images/sms.png)
+
+**设备与线路**
+
+![设备与线路](docs/images/device.png)
+
+**系统设置**
+
+![系统设置](docs/images/settings.png)
+
+**公网通话与服务连接信息**
+
+![公网通话与服务连接信息](docs/images/connections.png)
+
+**运行日志**
+
+![运行日志](docs/images/logs.png)
+
+</details>
+
 ## 功能介绍
 
 - **接打电话**：通过 EC20 的 SIM 卡拨打和接听普通手机号码，可使用手机 SIP App 或 SIP 话机通话。
@@ -38,6 +73,21 @@ EC20 SIP Gateway 是运行在 Linux 主机上的家庭电话网关。它通过 E
 - 建议预留至少 2 GB 磁盘空间。
 
 离线安装包不包含 Docker、Compose、Python 或主机 USB 驱动。默认服务端口为网页管理 TCP 8080、SIP UDP 5060 和 RTP UDP 10000–10049。
+
+### 硬件选购
+
+以下为项目维护者的商品，使用闲鱼 App 扫描图片中的二维码即可查看商品详情。已有兼容模块的用户可以自行使用。
+
+<table>
+  <tr>
+    <th>EC20 模块</th>
+    <th>EC20 家庭 SIP 网关</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/images/ec20-module-xianyu.jpg"><img src="docs/images/ec20-module-xianyu.jpg" alt="EC20 模块商品及闲鱼二维码" width="280"></a></td>
+    <td align="center"><a href="docs/images/ec20-gateway-xianyu.jpg"><img src="docs/images/ec20-gateway-xianyu.jpg" alt="EC20 家庭 SIP 网关商品及闲鱼二维码" width="280"></a></td>
+  </tr>
+</table>
 
 ## 下载与安装
 
